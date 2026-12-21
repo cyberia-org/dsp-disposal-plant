@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COCOMO II.2000 Report — 🏛️ DSP Disposal Plant</title>
+  <style>
+    :root { --bg:#09101a; --card:#121d2e; --border:rgba(59,130,246,0.28); --text:#eff6ff; --muted:#bfdbfe; --accent:#3b82f6; --emerald:#10b981; --hi:rgba(59,130,246,0.14); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:1060px; margin:0 auto; padding:2rem 1.25rem 3.5rem; }
+    a { color:#93c5fd; text-decoration:none; } a:hover { text-decoration:underline; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; margin-bottom:1.5rem; font-size:.92rem; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1.25rem; margin-bottom:1.25rem; }
+    h1 { margin:.2rem 0 .5rem; font-size:1.65rem; }
+    h2 { margin:1.6rem 0 .7rem; font-size:1.18rem; color:#93c5fd; }
+    p.sub { color:var(--muted); margin:.25rem 0 1rem; }
+    .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    table { width:100%; border-collapse:collapse; font-size:.9rem; }
+    th, td { padding:.55rem .65rem; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:var(--muted); font-weight:600; white-space:nowrap; }
+    .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    tr.highlight { background:var(--hi); }
+    code { background:#1a2a42; padding:.12rem .35rem; border-radius:4px; font-size:.86em; color:var(--emerald); }
+    @media (max-width:520px) { .wrap { padding:1.25rem .85rem 2.5rem; } .card { padding:.9rem; } table { font-size:.82rem; } th, td { padding:.45rem .5rem; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="./index.html">&larr; Back to 🏛️ DSP Disposal Plant</a>
+      <a href="https://github.com/cyberia-org/dsp-disposal-plant/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener">View Markdown Report on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h1>COCOMO II.2000 &amp; COCOMO 81 Engineering Report</h1>
+      <p class="sub"><strong>DSP Disposal Plant</strong> (<code>cyberia-org/dsp-disposal-plant</code>) &middot; Pure Rust + WebAssembly (GitHub Pages) &middot; Exchange rate: <code>85 INR = 1 USD</code></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Executive Metric</th><th class="num">Code &amp; Configs Only</th><th class="num">All Tracked Text</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Codebase Size</strong></td><td class="num"><strong>832 SLOC</strong> (10 files)</td><td class="num"><strong>863 SLOC</strong> (13 files)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Nominal</strong></td><td class="num">2.40 PM &middot; 4.85 mo &middot; <strong>$27,018</strong> (22,96,563 INR)</td><td class="num">2.50 PM &middot; 4.91 mo &middot; <strong>$28,127</strong> (23,90,836 INR)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Classical Calibrated</strong></td><td class="num">1.13 PM &middot; 3.82 mo &middot; <strong>$12,761</strong> (10,84,667 INR)</td><td class="num">1.18 PM &middot; 3.87 mo &middot; <strong>$13,285</strong> (11,29,192 INR)</td></tr>
+            <tr class="highlight"><td><strong>COCOMO II.2000 &mdash; AI-Tools Calibrated</strong></td><td class="num">0.51 PM &middot; 2.96 mo &middot; <strong>$5,739</strong> (4,87,790 INR)</td><td class="num">0.53 PM &middot; 3.00 mo &middot; <strong>$5,974</strong> (5,07,814 INR)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>1. Source Lines of Code (SLOC) Breakdown</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Component / Language</th><th class="num">Files</th><th class="num">SLOC</th></tr></thead>
+        <tbody>
+          <tr><td>Web Frontend (<code>web/index.html</code>, <code>web/styles.css</code>, <code>web/app.js</code>)</td><td class="num">3</td><td class="num"><strong>533</strong></td></tr>
+          <tr><td>Rust (<code>crates/disposal-core</code>, <code>crates/disposal-wasm</code>)</td><td class="num">2</td><td class="num"><strong>221</strong></td></tr>
+          <tr><td>Manifests &amp; CI/CD</td><td class="num">5</td><td class="num"><strong>78</strong></td></tr>
+          <tr><td>Markdown &amp; Metadata (<code>README.md</code>, <code>.gitignore</code>, <code>LICENSE</code>)</td><td class="num">3</td><td class="num"><strong>31</strong></td></tr>
+          <tr class="highlight"><td><strong>Code, Configs &amp; Build Subtotal</strong></td><td class="num"><strong>10</strong></td><td class="num"><strong>832</strong></td></tr>
+          <tr><td><strong>All Tracked Text Total</strong></td><td class="num"><strong>13</strong></td><td class="num"><strong>863</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; Code &amp; Configs (K = 0.832 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+          <tr><td>Basic COCOMO 81 &mdash; Organic</td><td class="num">0.832</td><td class="num">1.98</td><td class="num">300.7</td><td class="num">3.24</td><td class="num">0.61</td><td class="num"><strong>$22,258</strong></td><td class="num"><strong>18,91,961</strong></td></tr>
+          <tr><td>Basic COCOMO 81 &mdash; Semi-Detached</td><td class="num">0.832</td><td class="num">2.44</td><td class="num">371.1</td><td class="num">3.42</td><td class="num">0.71</td><td class="num"><strong>$27,467</strong></td><td class="num"><strong>23,34,699</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Nominal</td><td class="num">0.832</td><td class="num">2.40</td><td class="num">365.0</td><td class="num">4.85</td><td class="num">0.50</td><td class="num"><strong>$27,018</strong></td><td class="num"><strong>22,96,563</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Classical Calibrated</td><td class="num">0.832</td><td class="num">1.13</td><td class="num">172.4</td><td class="num">3.82</td><td class="num">0.30</td><td class="num"><strong>$12,761</strong></td><td class="num"><strong>10,84,667</strong></td></tr>
+          <tr class="highlight"><td>COCOMO II.2000 &mdash; AI-Tools Calibrated</td><td class="num">0.832</td><td class="num">0.51</td><td class="num">77.5</td><td class="num">2.96</td><td class="num">0.17</td><td class="num"><strong>$5,739</strong></td><td class="num"><strong>4,87,790</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; All Tracked Text (K = 0.863 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+          <tr><td>Basic COCOMO 81 &mdash; Organic</td><td class="num">0.863</td><td class="num">2.06</td><td class="num">312.5</td><td class="num">3.29</td><td class="num">0.63</td><td class="num"><strong>$23,130</strong></td><td class="num"><strong>19,66,048</strong></td></tr>
+          <tr><td>Basic COCOMO 81 &mdash; Semi-Detached</td><td class="num">0.863</td><td class="num">2.54</td><td class="num">386.6</td><td class="num">3.47</td><td class="num">0.73</td><td class="num"><strong>$28,616</strong></td><td class="num"><strong>24,32,343</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Nominal</td><td class="num">0.863</td><td class="num">2.50</td><td class="num">380.0</td><td class="num">4.91</td><td class="num">0.51</td><td class="num"><strong>$28,127</strong></td><td class="num"><strong>23,90,836</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Classical Calibrated</td><td class="num">0.863</td><td class="num">1.18</td><td class="num">179.5</td><td class="num">3.87</td><td class="num">0.31</td><td class="num"><strong>$13,285</strong></td><td class="num"><strong>11,29,192</strong></td></tr>
+          <tr class="highlight"><td>COCOMO II.2000 &mdash; AI-Tools Calibrated</td><td class="num">0.863</td><td class="num">0.53</td><td class="num">80.7</td><td class="num">3.00</td><td class="num">0.18</td><td class="num"><strong>$5,974</strong></td><td class="num"><strong>5,07,814</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

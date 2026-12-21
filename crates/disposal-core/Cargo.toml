@@ -1,0 +1,6 @@
+[package]
+name = "disposal-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Core facility modules, checklist, and listing metadata for DSP Disposal Plant"
