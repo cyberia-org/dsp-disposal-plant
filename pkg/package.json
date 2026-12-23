@@ -1,0 +1,17 @@
+{
+  "name": "disposal-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for DSP Disposal Plant landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "disposal_wasm_bg.wasm",
+    "disposal_wasm.js",
+    "disposal_wasm.d.ts"
+  ],
+  "main": "disposal_wasm.js",
+  "types": "disposal_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
